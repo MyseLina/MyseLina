@@ -27,7 +27,7 @@
 ### 🛠️ Technologies and tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,html,css,github,vscode,figma,sqlite,django" />
+  <img src="https://skillicons.dev/icons?i=python,html,css,github,vscode,sqlite,django,docker" />
 </p>
 
 ---
